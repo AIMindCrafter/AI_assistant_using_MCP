@@ -1,0 +1,14 @@
+[project]
+name = "mcpdemo"
+version = "0.1.0"
+description = "MCP-powered chatbot with FastAPI backend, web UI, and Docker deployment"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.115.12",
+    "langchain-groq>=1.1.2",
+    "langchain-openai>=1.1.14",
+    "mcp-use>=1.1.5",
+    "uvicorn>=0.34.2",
+]

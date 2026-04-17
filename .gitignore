@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build / tooling
+build/
+dist/
+*.egg-info/
+
+# Local app artifacts
+.playwright-mcp/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

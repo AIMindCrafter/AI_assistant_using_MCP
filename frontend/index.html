@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MCP Chatbot Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Agent Console</p>
+          <h1>MCP Chatbot</h1>
+        </div>
+        <div class="actions">
+          <button id="clearBtn" class="ghost">Clear Memory</button>
+        </div>
+      </header>
+
+      <section id="chatWindow" class="chat-window" aria-live="polite"></section>
+
+      <form id="chatForm" class="composer">
+        <label for="message" class="sr-only">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="3"
+          placeholder="Ask anything... e.g. Top 3 latest Airbnb company news links"
+          required
+        ></textarea>
+        <div class="composer-footer">
+          <p class="hint">Use natural-language prompts, not shell commands.</p>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+
+    <template id="messageTemplate">
+      <article class="msg">
+        <p class="role"></p>
+        <pre class="text"></pre>
+      </article>
+    </template>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

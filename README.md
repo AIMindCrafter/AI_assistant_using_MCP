@@ -1,3 +1,9 @@
+# AI_assistant_using_MCP
+
+
+<img width="1830" height="961" alt="project1 " src="https://github.com/user-attachments/assets/3e5672b5-f7e0-4235-8077-d06ffc0acfa9" />
+
+
 # MCP Chatbot (FastAPI + MCP Tools)
 
 A production-ready chatbot starter that combines:
@@ -116,4 +122,4 @@ It performs:
 ## Contributing
 
 Please read `CONTRIBUTING.md` before opening a pull request.
-# AI_assistant_using_MCP
+
